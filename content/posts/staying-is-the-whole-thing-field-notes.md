@@ -26,5 +26,3 @@ Today is day one back. Not because everything is fixed. Because I started again.
 Money comes and goes. A captured thought stays captured.
 
 — Joe Sanches, Leander, Texas
-
-*Field Notes is my journal, made public one thought at a time. I run businesses in Leander and Cedar Park, raise four kids with my wife Rachel, and write down what it costs to do both well. [More Field Notes](/field-notes)*
