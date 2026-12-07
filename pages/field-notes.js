@@ -41,11 +41,11 @@ export default function FieldNotes({ notes }) {
     <>
       <Head>
         <title>Field Notes — by Joe Sanches | Leander, TX</title>
-        <meta name="description" content="Field Notes is Joe Sanches' journal made public one thought at a time: running businesses he does not own, raising four kids in Leander, and capturing thoughts before they capture him." />
+        <meta name="description" content="Field Notes — by Joe Sanches, Leander, Texas." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={url} />
         <meta property="og:title" content="Field Notes — by Joe Sanches" />
-        <meta property="og:description" content="One man. Many arenas. One code. Field Notes from an operator in Leander, Texas." />
+        <meta property="og:description" content="Field Notes — by Joe Sanches, Leander, Texas." />
         <meta property="og:url" content={url} />
         <meta property="og:image" content={`${baseUrl}/og-image.jpg`} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
@@ -59,7 +59,6 @@ export default function FieldNotes({ notes }) {
         <header className="fn-hero">
           <p className="fn-crumb"><Link href="/">Home</Link> <span>/</span> Field Notes</p>
           <h1>Field Notes</h1>
-          <p className="fn-intro">I run businesses I don&apos;t own, raise a family I&apos;d die for, and write down what it costs to do both well. This is my journal, made public one thought at a time. Sanches Group is one business under my name. This is the name.</p>
         </header>
         <main className="fn-body">
           {notes.length === 0 ? (
@@ -87,7 +86,6 @@ export default function FieldNotes({ notes }) {
         .fn-crumb { font-size:13px; color:#6b6f5e; }
         .fn-crumb a { color:#6b6f5e; }
         .fn-hero h1 { font-size:42px; margin:10px 0 14px; }
-        .fn-intro { font-size:19px; line-height:1.6; color:#33362a; }
         .fn-body { max-width:760px; margin:0 auto; padding:16px 24px 48px; }
         .fn-card { background:#fff; border:1px solid #e3ddc9; border-top:3px solid var(--fn-gold); border-radius:8px; padding:22px; margin-bottom:20px; }
         .fn-card h2 { font-size:24px; margin:0 0 10px; }
