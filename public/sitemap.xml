@@ -2,12 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://joefsanches.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://joefsanches.com/pros</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://joefsanches.com/government</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <priority>0.95</priority>
   </url>
   <url>
@@ -26,23 +31,8 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/about</loc>
-    <lastmod>2026-10-31</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/apartments</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/buy-home-leander-tx</loc>
     <lastmod>2026-10-19</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/field-notes</loc>
-    <lastmod>2026-12-07</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -68,11 +58,6 @@
   <url>
     <loc>https://joefsanches.com/leander-real-estate-market-2026</loc>
     <lastmod>2026-10-19</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/new-construction</loc>
-    <lastmod>2026-11-23</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -106,18 +91,8 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/pros</loc>
-    <lastmod>2026-11-04</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/realtor</loc>
-    <lastmod>2026-11-15</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/rentals</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -126,293 +101,73 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/services/built-ins-carpentry-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/built-ins-carpentry-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/built-ins-carpentry-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/services/built-ins-carpentry-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/built-ins-carpentry-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/deck-patio-builder-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/deck-patio-builder-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/deck-patio-builder-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/deck-patio-builder-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/deck-patio-builder-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/drywall-repair-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/drywall-repair-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/drywall-repair-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/drywall-repair-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/drywall-repair-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/electrical-lighting-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/electrical-lighting-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/electrical-lighting-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/electrical-lighting-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/electrical-lighting-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/facilities-maintenance-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/flooring-installation-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/flooring-installation-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/flooring-installation-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/flooring-installation-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/flooring-installation-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/handyman-services-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/handyman-services-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/handyman-services-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/handyman-services-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/handyman-services-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/home-remodeling-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/home-remodeling-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/home-remodeling-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/home-remodeling-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/home-remodeling-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/interior-exterior-painting-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/interior-exterior-painting-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/interior-exterior-painting-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/interior-exterior-painting-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/interior-exterior-painting-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/landscaping-grounds-maintenance-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/landscaping-grounds-maintenance-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/landscaping-grounds-maintenance-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/landscaping-grounds-maintenance-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/landscaping-grounds-maintenance-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/pressure-washing-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/pressure-washing-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/pressure-washing-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/services/pressure-washing-leander-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/pressure-washing-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/tree-removal-austin-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/tree-removal-cedar-park-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/tree-removal-georgetown-tx</loc>
-    <lastmod>2026-11-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/services/tree-removal-round-rock-tx</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/whats-my-home-worth</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/work</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/credentials</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -577,7 +332,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/best-neighborhoods-in-leander-tx-for-families-2026</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -601,18 +356,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/posts/built-ins-media-wall-cost-leander-cedar-park</loc>
-    <lastmod>2026-11-05</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/posts/cash-buyers-leander-texas-real-estate</loc>
     <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/posts/cedar-park-tx-neighborhood-guide-2026</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -636,18 +386,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/posts/chandelier-installation-cost-leander-cedar-park</loc>
-    <lastmod>2026-11-06</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/posts/crystal-falls-leander-tx-community-guide</loc>
     <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://joefsanches.com/posts/crystal-falls-vs-travisso-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -687,7 +432,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/georgetown-tx-vs-leander-tx-which-should-you-choose-2026</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -703,91 +448,6 @@
   <url>
     <loc>https://joefsanches.com/posts/hoa-tree-removal-rules-leander-tx</loc>
     <lastmod>2026-10-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-berry-creek-georgetown-tx</loc>
-    <lastmod>2026-11-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-brushy-creek-cedar-park-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-bryson-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-buttercup-creek-cedar-park-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-cat-hollow-round-rock-tx</loc>
-    <lastmod>2026-11-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-crystal-falls-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-forest-creek-round-rock-tx</loc>
-    <lastmod>2026-11-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-georgetown-village-georgetown-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-larkspur-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-paloma-lake-round-rock-tx</loc>
-    <lastmod>2026-11-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-rancho-sienna-leander-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-siena-round-rock-tx</loc>
-    <lastmod>2026-11-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-sun-city-georgetown-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-teravista-round-rock-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-travisso-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-twin-creeks-cedar-park-tx</loc>
-    <lastmod>2026-11-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/home-repairs-wolf-ranch-georgetown-tx</loc>
-    <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -822,7 +482,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/how-to-choose-tree-service-leander</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -842,7 +502,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/hypoxylon-canker-oak-trees-texas</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1027,7 +687,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/military-relocation-to-austin-tx-va-loan-guide-2026</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1082,7 +742,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/new-construction-homes-leander-tx-2026</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-07-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1098,11 +758,6 @@
   <url>
     <loc>https://joefsanches.com/posts/palmera-ridge-leander-tx-new-homes</loc>
     <lastmod>2026-10-19</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://joefsanches.com/posts/panel-upgrade-cost-leander-cedar-park</loc>
-    <lastmod>2026-11-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1122,7 +777,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/rancho-sienna-leander-tx-homes</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1137,7 +792,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/round-rock-tx-real-estate-buyer-guide-2026</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1171,11 +826,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/posts/staying-is-the-whole-thing-field-notes</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/posts/stump-grinding-cost-leander-cedar-park</loc>
     <lastmod>2026-10-03</lastmod>
     <priority>0.7</priority>
@@ -1192,7 +842,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/texas-vlb-vs-va-loan-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1267,7 +917,7 @@
   </url>
   <url>
     <loc>https://joefsanches.com/posts/tree-trimming-cost-cedar-park-tx</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1276,13 +926,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://joefsanches.com/posts/va-approved-builders-leander-tx</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://joefsanches.com/posts/va-loan-homes-leander-tx</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1343,6 +988,61 @@
   <url>
     <loc>https://joefsanches.com/posts/williamson-county-vs-travis-county-which-side-of-leander-saves-you-more-in-taxes</loc>
     <lastmod>2026-10-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/privacy-policy</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/services/sewer-line-repair-central-texas</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/how-long-does-drywall-repair-take</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/popcorn-ceiling-removal-cost-leander-cedar-park</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/drywall-repairs-to-make-before-selling-your-house</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/how-much-does-vinyl-plank-flooring-cost-installed</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/how-long-does-flooring-installation-take</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/what-to-do-before-flooring-installers-arrive</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/how-much-does-a-bathroom-remodel-cost-central-texas</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/how-long-does-a-bathroom-remodel-take</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://joefsanches.com/posts/what-a-contractor-needs-before-quoting-your-remodel</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
