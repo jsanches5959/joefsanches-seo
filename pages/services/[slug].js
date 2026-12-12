@@ -138,7 +138,7 @@ export default function Service({ service, others }) {
           <h1>{service.h1}</h1>
           <p className="svc-intro">{service.intro}</p>
           <div className="svc-trust">
-            <span>Licensed &amp; Insured</span><i />
+            <span>Licensed Trade Partners</span><i />
             <span>Free Estimates</span><i />
             <span>Any Project, One Call</span><i />
             <span>Written Quotes</span>
