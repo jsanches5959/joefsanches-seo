@@ -129,7 +129,7 @@ const css = `
   /* The Thinking Man: the brand in one image. A strategist over a chess
      board with the plans beside it — judgment before labor. */
   .hero-thinker {
-    display: block; width: min(400px, 100%); height: auto;
+    display: block; width: min(560px, 100%); height: auto;
     margin: 0 auto 26px; border-radius: 12px;
     box-shadow: 0 18px 44px rgba(22,24,15,.16);
   }
@@ -255,7 +255,7 @@ const css = `
   .svc-tile-icon { color: var(--olive); margin-bottom: 6px; }
   .svc-tile strong { font-size: 17px; font-weight: 900; color: var(--ink); line-height: 1.25; }
   .svc-tile span { font-size: 14px; color: var(--muted); line-height: 1.5; }
-  .how { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
+  .how { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 28px; }
   .how li { display: flex; gap: 14px; align-items: flex-start; padding: 20px; border-radius: 10px; background: rgba(200,168,75,.12); }
   .how b { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--gold); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: 900; }
   .how strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 2px; }
@@ -339,6 +339,7 @@ const css = `
   @media (max-width: 1040px) {
     .specs { grid-template-columns: repeat(3, 1fr); }
     .svc-grid { grid-template-columns: repeat(3, 1fr); }
+    .how { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 860px) {
     /* The section links can go on a phone — the page is one scroll — but the
@@ -400,23 +401,25 @@ const DOES = [
 // readers, so it leads with this grid and the estimate form. A service with
 // its own page links there; the rest go straight to the form.
 const SERVICES = [
-  { icon: 'tree',     name: 'Tree Removal & Trimming',  note: 'Removals, pruning, stumps, storm cleanup', href: '/tree-removal-leander-tx' },
-  { icon: 'sprayer',  name: 'Pressure Washing',         note: 'Driveways, siding, decks, commercial lots', href: '/services/pressure-washing-leander-tx' },
-  { icon: 'trowel',   name: 'Drywall Repair',           note: 'Patches, cracks, water damage, texture',  href: '/services/drywall-repair-leander-tx' },
-  { icon: 'roller',   name: 'Painting',                 note: 'Interior, exterior, cabinets, trim',      href: '/services/interior-exterior-painting-leander-tx' },
-  { icon: 'building', name: 'Make-Readies & Unit Turns', note: 'Rentals, apartments, move-outs',         href: '/services/facilities-maintenance-austin-tx' },
-  { icon: 'squeegee', name: 'Cleaning & Janitorial',    note: 'Move-out, post-construction, recurring',  href: '/services/facilities-maintenance-austin-tx' },
-  { icon: 'leaf',     name: 'Landscaping & Grounds',    note: 'Cleanups, mulch, mowing, brush clearing', href: '/services/landscaping-grounds-maintenance-leander-tx' },
+  { icon: 'planks',   name: 'Flooring',                 note: 'LVP, tile, laminate, hardwood — priced in writing first', href: '/services/flooring-installation-leander-tx' },
+  { icon: 'hardhat',  name: 'Remodeling',               note: 'Kitchens, baths, full interiors — line-by-line scope', href: '/services/home-remodeling-leander-tx' },
+  { icon: 'pipe',     name: 'Plumbing & Sewer Lines',   note: 'Sewer repair & replacement, water lines — licensed plumbing partners', href: '/services/sewer-line-repair-central-texas' },
+  { icon: 'trowel',   name: 'Drywall',                  note: 'Patches, cracks, water damage, texture matched',  href: '/services/drywall-repair-leander-tx' },
+  { icon: 'roller',   name: 'Painting',                 note: 'Interior, exterior, cabinets — prep spelled out in writing',      href: '/services/interior-exterior-painting-leander-tx' },
+  { icon: 'trowel',   name: 'Tile',                     note: 'Floors, showers, backsplashes',           href: '#contact' },
+  { icon: 'hvac',     name: 'HVAC & Electrical',        note: 'Through licensed partner crews — the partner license on your contract', href: '#contact' },
+  { icon: 'leaf',     name: 'Landscaping & Grounds',    note: 'Cleanups, mulch, mowing, recurring grounds care', href: '/services/landscaping-grounds-maintenance-leander-tx' },
+  { icon: 'building', name: 'Make-Readies & Unit Turns', note: 'Turns, make-readies, punch lists for rentals & portfolios',         href: '/services/facilities-maintenance-austin-tx' },
+  { icon: 'squeegee', name: 'Final Cleaning',           note: 'Move-out, post-construction, recurring cleaning',  href: '/services/facilities-maintenance-austin-tx' },
   { icon: 'toolbox',  name: 'Handyman & Repairs',       note: 'The punch list you keep putting off',     href: '/services/handyman-services-leander-tx' },
-  { icon: 'hardhat',  name: 'Remodeling',               note: 'Kitchens, baths, build-outs',             href: '/services/home-remodeling-leander-tx' },
-  { icon: 'planks',   name: 'Flooring',                 note: 'LVP, tile, laminate, repairs',            href: '/services/flooring-installation-leander-tx' },
   { icon: 'deck',     name: 'Patios & Decks',           note: 'New builds and repairs',                  href: '/services/deck-patio-builder-leander-tx' },
   { icon: 'toolbox',  name: 'Built-Ins & Carpentry',    note: 'Media walls, shelving, trim, doors',      href: '/services/built-ins-carpentry-leander-tx' },
   { icon: 'bolt',     name: 'Lighting & EV Chargers',   note: 'Fixtures, chandeliers, Tesla chargers',   href: '/services/electrical-lighting-leander-tx' },
-  { icon: 'roof',     name: 'Roofing, Electrical, Plumbing & HVAC', note: 'Meter work too — through licensed partners', href: '#contact' },
+  { icon: 'sprayer',  name: 'Pressure Washing',         note: 'Driveways, siding, decks, commercial lots', href: '/services/pressure-washing-leander-tx' },
+  { icon: 'tree',     name: 'Tree Removal & Trimming',  note: 'Removals, pruning, stumps, storm cleanup', href: '/tree-removal-leander-tx' },
 ];
 
-const AREAS = ['Leander','Cedar Park','Austin','Round Rock','Georgetown','Pflugerville','Liberty Hill','Hutto','Kyle','Buda','San Marcos','Temple','Statewide (Gov)'];
+const AREAS = ['Austin','Leander','Cedar Park','Georgetown','Round Rock','Liberty Hill','Pflugerville','Hutto','Taylor','Lakeway','Manor','Jarrell','Elgin','Bee Cave','Lago Vista','Jonestown','West Lake Hills','Brushy Creek','Jollyville','Anderson Mill','Hudson Bend','Del Valle','Florence','Granger','Bartlett','Thrall','Serenada','Rollingwood','San Leanna','Coupland','Weir'];
 
 const allServices = SERVICES.map((sv) => sv.name);
 
@@ -426,7 +429,7 @@ const orgSchema = {
   '@id': 'https://joefsanches.com/#sanchesgroup',
   name: 'Sanches Group',
   alternateName: ['Joe Sanches LLC'],
-  slogan: 'Ready for anything.',
+  slogan: 'One call. Any job. Handled.',
   url: 'https://joefsanches.com',
   telephone: '+1-512-663-8867',
   email: 'hello@joefsanches.com',
@@ -448,7 +451,7 @@ const orgSchema = {
      come from, so the connection is worth making explicit rather than leaving
      Google to infer it from a matching phone number. */
   sameAs: [
-    'https://g.page/r/Ccptwgcf36ilEBM/review',
+    'https://g.page/r/CS5gIVIj8I-AEBE',
     'https://www.facebook.com/joefsanches',
     'https://www.linkedin.com/in/joefsanches',
   ],
@@ -464,7 +467,7 @@ const orgSchema = {
   knowsAbout: allServices,
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
-    name: 'Tree, grounds, construction, repair and maintenance services',
+    name: 'Flooring, remodeling, plumbing, drywall, construction, repair and maintenance services',
     itemListElement: allServices.map((name) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name },
@@ -499,20 +502,20 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Sanches Group — Tree Removal &amp; Remodeling in Leander TX</title>
-        <meta name="description" content="Tree removal, remodeling, drywall, paint, flooring, hauling and make-readies across Leander, Cedar Park and the Austin area. Any project — just ask." />
+        <title>Sanches Group — One Call. Any Job. Handled. | Central Texas</title>
+        <meta name="description" content="Flooring, remodeling, plumbing and sewer lines, drywall and more across Travis and Williamson County. One call, a written price, and a crew that handles it. Free estimates: 512-663-8867." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href="https://joefsanches.com" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Sanches Group — Ready for Anything | Leander, TX" />
-        <meta property="og:description" content="Tree removal, remodeling, drywall, paint and property maintenance across Central Texas — one company, one name on every job." />
+        <meta property="og:title" content="Sanches Group — One Call. Any Job. Handled. | Central Texas" />
+        <meta property="og:description" content="Flooring, remodels, plumbing, drywall and the jobs nobody else wants to figure out, across Travis and Williamson County. One call, one name on every job." />
         <meta property="og:url" content="https://joefsanches.com" />
         <meta property="og:image" content="https://joefsanches.com/og-image.jpg" />
         {/* Without these, the homepage shared on X or in any app that reads
             Twitter cards came through as a bare link. */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Sanches Group — Ready for Anything | Leander, TX" />
-        <meta name="twitter:description" content="Tree removal, remodeling, drywall, paint and property maintenance across Central Texas — one company, one name on every job." />
+        <meta name="twitter:title" content="Sanches Group — One Call. Any Job. Handled. | Central Texas" />
+        <meta name="twitter:description" content="Flooring, remodels, plumbing, drywall and the jobs nobody else wants to figure out, across Travis and Williamson County. One call, one name on every job." />
         <meta name="twitter:image" content="https://joefsanches.com/og-image.jpg" />
         <style dangerouslySetInnerHTML={{ __html: css }} />
         <script
@@ -543,32 +546,54 @@ export default function Home() {
       <section className="home-hero" id="top">
         <span className="hero-skyline" aria-hidden="true" />
         <div className="hero-inner">
-          <img className="hero-thinker" src="/thinking-man-chess.svg" alt="A strategist thinking over a chess board, blueprints and house plans beside the board" width="1280" height="1920" />
-          <span className="hero-eyebrow">Leander · Williamson &amp; Travis County · Central Texas</span>
+          <img className="hero-thinker" src="/thinking-man-chess.svg" alt="A strategist thinking over a chess board, blueprints and house plans beside the board" width="2352" height="1008" />
+          <span className="hero-eyebrow">Central Texas · Travis County and Williamson County</span>
           <h1>
-            <span className="sr">Sanches Group — trees, drywall, paint, remodels, hauling, make-readies. Ready for anything.</span>
+            <span className="sr">Sanches Group — One call. Any job. Handled. Flooring, remodels, plumbing, drywall and more across Travis and Williamson County.</span>
             <span aria-hidden="true">
-              <span className="lede">Sanches Group</span>
-              <RotatingWord />
+              <span className="lede">One call.</span>
+              <span className="slot"><span className="word mid">Any job. Handled.</span></span>
             </span>
           </h1>
           <p className="hero-tag">I think <em>ten moves ahead</em> on your money.</p>
           <p className="hero-sub">
-            <strong>Whatever the property needs, we can put a crew on it.</strong> Trees,
-            remodels, drywall, paint, flooring, hauling, turns, grounds &mdash; and the jobs
-            that don&rsquo;t have a name. Tell us what it is. If it isn&rsquo;t ours, we&rsquo;ll
-            tell you that too, and usually who to call.
+            <strong>Flooring, remodels, plumbing, drywall, and the jobs nobody else wants
+            to figure out.</strong> Joe and his crew work for homeowners, property managers,
+            and builders across Travis and Williamson County. Hand us a problem and we find
+            a way to get it done.
           </p>
           <div className="hero-ctas">
-            <a href="#contact" className="btn-gold">Get a Free Estimate</a>
-            <a href="#services" className="btn-outline">See All Services</a>
+            <a href="tel:5126638867" className="btn-gold">Call or Text 512-663-8867</a>
+            <a href="#contact" className="btn-outline">Get a Free Estimate</a>
           </div>
           <div className="hero-trust">
-            <span>Any Project, One Call</span>
+            <span>Free Written Estimates</span>
+            <span>Veteran-Owned · Texas HUB Certified</span>
             <span>Crews Across Central Texas</span>
-            <span>Free, Written Estimates</span>
-            <span>Licensed &amp; Insured</span>
           </div>
+        </div>
+      </section>
+
+      {/* PROOF STRIP — the customers named in plain text, right under the hero.
+          Names only, per Joe's approval on Dec 12, 2026: no client logos. */}
+      <section className="sec">
+        <div className="w">
+          <span className="eyebrow">Proof</span>
+          <h2 className="title">Who we do work for</h2>
+          <div className="areas" style={{ marginTop: '6px' }}>
+            <span className="area">City of Georgetown</span>
+            <span className="area">Texas Workforce Commission</span>
+            <span className="area">Homeowners across Travis and Williamson County</span>
+            <span className="area">Property managers, builders, and general contractors</span>
+          </div>
+          <p className="lead" style={{ marginTop: '26px' }}>
+            Sanches Group was awarded water line replacement work by the City of Georgetown,
+            and recently completed work for the Texas Workforce Commission. The same crews
+            and the same standard run your house, your rentals, or your job site.
+          </p>
+          <p className="lead">
+            <strong>We do cool stuff.</strong>
+          </p>
         </div>
       </section>
 
@@ -578,8 +603,8 @@ export default function Home() {
           <span className="eyebrow">Services</span>
           <h2 className="title">What do you need done?</h2>
           <p className="lead">
-            Pick a service for the details, or go straight to the estimate form. One request
-            covers it, even if your list has five different jobs on it.
+            Pick a service, or skip the list and send the whole problem. One request covers
+            it, even if the list has five different trades on it.
           </p>
           <div className="svc-grid">
             {SERVICES.map((sv) => (
@@ -593,10 +618,9 @@ export default function Home() {
           <div className="anything">
             <h3>Not on the list? Ask anyway.</h3>
             <p>
-              That grid is what people ask for most &mdash; it is not the edge of what we do.
-              A shed that needs tearing out. A garage packed to the roof. A fence the storm
-              took. A punch list three other people have already looked at and passed on.
-              If it is on the property, we can usually mobilize a crew for it inside the week.
+              Tree work, decks and patios, built-ins, pressure washing, hauling, and the
+              punch list you keep putting off. If it is on the property, ask. That grid is
+              what people ask for most, not the limit of what we do.
             </p>
             <p>
               And when it genuinely is not ours, you get a straight answer the same day and
@@ -606,9 +630,10 @@ export default function Home() {
           </div>
 
           <ol className="how">
-            <li><b>1</b><div><strong>Tell us what you need</strong><p>Fill out the estimate form and add photos. It takes about two minutes.</p></div></li>
-            <li><b>2</b><div><strong>Get a written price</strong><p>Usually the same day, with no obligation.</p></div></li>
-            <li><b>3</b><div><strong>We mobilize</strong><p>The right crew on site, and the same name answerable for it until the last item is signed off.</p></div></li>
+            <li><b>1</b><div><strong>Tell Joe what you need</strong><p>Call or text 512-663-8867, or send the estimate form with photos. Two minutes. Photos get you a real range before anyone drives out.</p></div></li>
+            <li><b>2</b><div><strong>Get a written price</strong><p>A written scope and price before work starts, usually the same day, with no obligation. If part of the job needs a licensed trade, the estimate names that split up front.</p></div></li>
+            <li><b>3</b><div><strong>The right crew shows up</strong><p>Joe puts the crew he trusts on it and runs the job himself: materials ordered, trades sequenced, schedule in writing.</p></div></li>
+            <li><b>4</b><div><strong>Walk it and sign off</strong><p>We walk the finished work with you and close the punch list before the final invoice. Joe and his crew answer for it from the first call to the last item.</p></div></li>
           </ol>
           <p className="cap-foot">
             Sanches Group manages your project start to finish. Licensed trades are handled
@@ -754,7 +779,7 @@ export default function Home() {
             <div className="spec"><span className="spec-val">SAM.gov</span><span className="spec-label">Active Federal Reg.</span></div>
             <div className="spec"><span className="spec-val">21829543</span><span className="spec-label">Texas B2G VID</span></div>
             <div className="spec"><span className="spec-val">Gen. Contractor</span><span className="spec-label">Construction &amp; Remodeling</span></div>
-            <div className="spec"><span className="spec-val">Insured</span><span className="spec-label">Full Commercial</span></div>
+            <div className="spec"><span className="spec-val">CMBL</span><span className="spec-label">TX Master Bidders List</span></div>
           </div>
           <div className="band-links">
             <a href="/credentials">What these mean &amp; how to verify →</a>
@@ -771,36 +796,50 @@ export default function Home() {
               <img src="/joe.jpg" alt="Joe Sanches, who runs Sanches Group" className="about-img" width="760" height="872" loading="lazy" />
             </div>
             <div>
-              <span className="eyebrow">The name</span>
-              <h2 className="title">Sanches is a framing name.</h2>
-              <span className="about-role">Joe Sanches LLC · Sanches Group · Leander, Texas</span>
+              <span className="eyebrow">About</span>
+              <h2 className="title">Capability Statement</h2>
+              <span className="about-role">Joe Sanches LLC · Sanches Group · Central Texas</span>
               <p className="about-bio">
-                My father and his brothers framed houses. I was on job sites before I was old
-                enough to work on them, and the name on this company is the one that was on
-                those crews. That is the whole reason it is the name and not something
-                invented in a branding exercise.
+                Joe Sanches LLC (Sanches Group) is a service-disabled veteran-owned company
+                based in Leander, Texas, serving Travis County and Williamson County. The
+                company is a one-stop shop for facility maintenance and interior trades:
+                flooring, remodeling and renovation, drywall, painting, tile and interior
+                finishes, unit turns and make-readies, final cleaning, landscaping, and
+                light demolition. Licensed trade work is covered through licensed partners:
+                plumbing and sewer work through licensed plumbing partners, and HVAC and
+                electrical through licensed partner crews.
               </p>
               <p className="about-bio">
-                Sanches Group is what it grew into: crews, a bench of trades, and the
-                certifications to work for government and institutional clients alongside
-                homeowners. I still answer the phone and walk the job. As this grows that
-                will not always be me on site &mdash; but it will always be a name you can
-                put to the work.
+                <strong>Who we serve:</strong> homeowners, property managers and apartment
+                portfolios, builders and general contractors, and government and
+                institutional buyers. <strong>Past performance:</strong> water line
+                replacement work awarded by the City of Georgetown. A plumbing project
+                (grease trap replacement) recently completed for the Texas Workforce
+                Commission. Ongoing maintenance, unit turns, and rehab work across apartment
+                communities and property management portfolios, including Greystar-managed
+                properties.
+              </p>
+              <p className="about-bio">
+                Joe Sanches, principal, is a U.S. Marine Corps veteran. Joe and his crew run
+                every job the same way: a written scope, the right hands on each trade, and
+                follow-through until the punch list is closed. Odd jobs, stacked jobs, and
+                jobs other crews passed on are normal work here. Service in English and
+                Spanish.
               </p>
               <div className="creds">
-                <span className="cred">Licensed &amp; Insured</span>
-                <span className="cred">General Contractor</span>
-                <span className="cred">Written Estimates</span>
                 <span className="cred">Texas HUB · VetHUB</span>
                 <span className="cred">SDVOSB Certified</span>
-                <span className="cred">SAM.gov Registered</span>
+                <span className="cred">SAM.gov Active</span>
+                <span className="cred">Texas CMBL Vendor</span>
+                <span className="cred">NAICS 238110 · 238210 · 236220</span>
+                <span className="cred">English &amp; Spanish</span>
               </div>
               <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
                 <a href="tel:5126638867" className="btn-gold">Call 512-663-8867</a>
                 <a href="mailto:hello@joefsanches.com" className="btn-outline">hello@joefsanches.com</a>
               </div>
               <p className="about-bio" style={{ marginTop: '18px' }}>
-                <a href="/about">The full story — framing, aviation maintenance, and a decade moving product →</a>
+                <a href="/about">More about Sanches Group →</a>
               </p>
             </div>
           </div>
@@ -834,11 +873,10 @@ export default function Home() {
       <section className="sec">
         <div className="w">
           <span className="eyebrow">Service Area</span>
-          <h2 className="title">Central Texas.</h2>
+          <h2 className="title">All of Central Texas. Both counties.</h2>
           <p className="lead">
-            Based in Leander, Williamson County. We cover the Austin metro for tree, grounds,
-            construction and maintenance work, and take government and large commercial work
-            statewide.
+            Homeowners, property managers, and builders across Travis County and Williamson
+            County. If your city is on this list, we run work there.
           </p>
           <div className="areas">
             {AREAS.map((a) => <span key={a} className="area">{a}</span>)}
@@ -850,10 +888,11 @@ export default function Home() {
       <section className="sec alt" id="reach">
         <div className="w">
           <span className="eyebrow">Contact</span>
-          <h2 className="title">Talk to Joe directly.</h2>
+          <h2 className="title">Whatever it is, start with one call.</h2>
           <p className="lead">
-            No answering service and no bid coordinator. Tell us what the property needs and
-            you&apos;ll hear back, usually the same day.
+            Flooring, a remodel, a sewer line, or a list you cannot even name yet. Text a
+            photo of the problem to 512-663-8867 and get a straight answer: what it takes,
+            what it costs, and when it can start.
           </p>
           <div className="contact-grid">
             <div>
@@ -940,7 +979,7 @@ export default function Home() {
         </div>
         <p>© {new Date().getFullYear()} Joe Sanches LLC · Sanches Group · Leander, Texas</p>
         <p>512-663-8867 · <a href="mailto:hello@joefsanches.com">hello@joefsanches.com</a></p>
-        <p>Service-Disabled Veteran-Owned · Texas HUB Certified · SDVOSB · SAM.gov Active · Licensed &amp; Insured</p>
+        <p>Service-Disabled Veteran-Owned · Texas HUB Certified · SDVOSB · SAM.gov Active</p>
         <img
           src="https://comptroller.texas.gov/purchasing/images/vethub-certified-logo-2025.svg"
           alt="Texas Veteran-Owned Business Certified"
