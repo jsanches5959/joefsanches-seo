@@ -555,7 +555,7 @@ export default function Home() {
               <span className="slot"><span className="word mid">Any job. Handled.</span></span>
             </span>
           </h1>
-          <p className="hero-tag">I think <em>ten moves ahead</em> on your money.</p>
+          <p className="hero-tag">The Sanches Group. <em>We treat your money like our own.</em></p>
           <p className="hero-sub">
             <strong>Flooring, remodels, plumbing, drywall, and the jobs nobody else wants
             to figure out.</strong> Joe and his crew work for homeowners, property managers,
