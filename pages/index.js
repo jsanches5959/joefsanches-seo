@@ -941,7 +941,7 @@ export default function Home() {
           <div className="compliance-grid">
             <div className="compliance-block">
               <span className="compliance-block-label">Licensed Trade Work</span>
-              <p>Sanches Group manages your project start to finish. Licensed trades are handled by our licensed partners — one call, one name owns the result. General construction, remodeling, finish trades and tree work are self-performed by our own crews.</p>
+              <p>Sanches Group manages your project start to finish. Licensed trades are handled by our licensed partners — one call, one name owns the result. General construction, remodeling, finish trades and tree work are managed by Sanches Group and performed by our crews and vetted partners.</p>
             </div>
             <div className="compliance-block">
               <span className="compliance-block-label">Spot Purchase Availability</span>
