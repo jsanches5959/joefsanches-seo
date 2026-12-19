@@ -1,6 +1,636 @@
 {
   "redirects": [
     {
+      "source": "/government",
+      "destination": "https://thesanchesgroup.com/government",
+      "permanent": true
+    },
+    {
+      "source": "/tree-removal-leander-tx",
+      "destination": "https://thesanchesgroup.com/tree-removal-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/pros",
+      "destination": "https://thesanchesgroup.com/pros",
+      "permanent": true
+    },
+    {
+      "source": "/services/built-ins-carpentry-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/built-ins-carpentry-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/built-ins-carpentry-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/built-ins-carpentry-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/built-ins-carpentry-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/built-ins-carpentry-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/built-ins-carpentry-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/built-ins-carpentry-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/built-ins-carpentry-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/built-ins-carpentry-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-patio-builder-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/deck-patio-builder-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-patio-builder-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/deck-patio-builder-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-patio-builder-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/deck-patio-builder-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-patio-builder-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/deck-patio-builder-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/deck-patio-builder-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/deck-patio-builder-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/drywall-repair-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/drywall-repair-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/drywall-repair-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/drywall-repair-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/drywall-repair-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/drywall-repair-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/drywall-repair-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/drywall-repair-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/drywall-repair-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/drywall-repair-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical-lighting-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/electrical-lighting-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical-lighting-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/electrical-lighting-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical-lighting-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/electrical-lighting-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical-lighting-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/electrical-lighting-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical-lighting-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/electrical-lighting-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/facilities-maintenance-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/facilities-maintenance-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-installation-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/flooring-installation-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-installation-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/flooring-installation-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-installation-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/flooring-installation-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-installation-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/flooring-installation-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/flooring-installation-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/flooring-installation-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/handyman-services-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/handyman-services-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/handyman-services-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/handyman-services-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/handyman-services-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/handyman-services-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/handyman-services-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/handyman-services-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/handyman-services-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/handyman-services-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-remodeling-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/home-remodeling-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-remodeling-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/home-remodeling-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-remodeling-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/home-remodeling-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-remodeling-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/home-remodeling-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-remodeling-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/home-remodeling-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-exterior-painting-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/interior-exterior-painting-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-exterior-painting-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/interior-exterior-painting-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-exterior-painting-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/interior-exterior-painting-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-exterior-painting-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/interior-exterior-painting-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/interior-exterior-painting-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/interior-exterior-painting-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/landscaping-grounds-maintenance-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/landscaping-grounds-maintenance-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/landscaping-grounds-maintenance-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/landscaping-grounds-maintenance-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/landscaping-grounds-maintenance-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/landscaping-grounds-maintenance-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/landscaping-grounds-maintenance-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/landscaping-grounds-maintenance-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/landscaping-grounds-maintenance-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/landscaping-grounds-maintenance-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/pressure-washing-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/pressure-washing-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/pressure-washing-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/pressure-washing-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/pressure-washing-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/pressure-washing-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/pressure-washing-leander-tx",
+      "destination": "https://thesanchesgroup.com/services/pressure-washing-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/pressure-washing-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/pressure-washing-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/sewer-line-repair-central-texas",
+      "destination": "https://thesanchesgroup.com/services/sewer-line-repair-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/services/tree-removal-austin-tx",
+      "destination": "https://thesanchesgroup.com/services/tree-removal-austin-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/tree-removal-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/services/tree-removal-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/tree-removal-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/services/tree-removal-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/services/tree-removal-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/services/tree-removal-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "https://thesanchesgroup.com/work",
+      "permanent": true
+    },
+    {
+      "source": "/credentials",
+      "destination": "https://thesanchesgroup.com/credentials",
+      "permanent": true
+    },
+    {
+      "source": "/posts/best-time-to-remove-trees-central-texas",
+      "destination": "https://thesanchesgroup.com/posts/best-time-to-remove-trees-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/built-ins-media-wall-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/built-ins-media-wall-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/cedar-tree-removal-ashe-juniper-leander",
+      "destination": "https://thesanchesgroup.com/posts/cedar-tree-removal-ashe-juniper-leander",
+      "permanent": true
+    },
+    {
+      "source": "/posts/chandelier-installation-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/chandelier-installation-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/drywall-cracks-when-to-worry-central-texas",
+      "destination": "https://thesanchesgroup.com/posts/drywall-cracks-when-to-worry-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/drywall-repair-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/drywall-repair-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/drywall-repairs-to-make-before-selling-your-house",
+      "destination": "https://thesanchesgroup.com/posts/drywall-repairs-to-make-before-selling-your-house",
+      "permanent": true
+    },
+    {
+      "source": "/posts/emergency-tree-removal-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/emergency-tree-removal-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/ev-charger-installation-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/ev-charger-installation-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/exterior-paint-texas-heat-how-long-lasts",
+      "destination": "https://thesanchesgroup.com/posts/exterior-paint-texas-heat-how-long-lasts",
+      "permanent": true
+    },
+    {
+      "source": "/posts/hackberry-tree-removal-texas",
+      "destination": "https://thesanchesgroup.com/posts/hackberry-tree-removal-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/hoa-tree-removal-rules-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/hoa-tree-removal-rules-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-berry-creek-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-berry-creek-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-brushy-creek-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-brushy-creek-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-bryson-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-bryson-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-buttercup-creek-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-buttercup-creek-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-cat-hollow-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-cat-hollow-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-crystal-falls-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-crystal-falls-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-forest-creek-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-forest-creek-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-georgetown-village-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-georgetown-village-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-larkspur-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-larkspur-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-paloma-lake-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-paloma-lake-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-rancho-sienna-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-rancho-sienna-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-siena-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-siena-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-sun-city-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-sun-city-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-teravista-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-teravista-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-travisso-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-travisso-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-twin-creeks-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-twin-creeks-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/home-repairs-wolf-ranch-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/posts/home-repairs-wolf-ranch-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-long-does-a-bathroom-remodel-take",
+      "destination": "https://thesanchesgroup.com/posts/how-long-does-a-bathroom-remodel-take",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-long-does-drywall-repair-take",
+      "destination": "https://thesanchesgroup.com/posts/how-long-does-drywall-repair-take",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-long-does-flooring-installation-take",
+      "destination": "https://thesanchesgroup.com/posts/how-long-does-flooring-installation-take",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-much-does-a-bathroom-remodel-cost-central-texas",
+      "destination": "https://thesanchesgroup.com/posts/how-much-does-a-bathroom-remodel-cost-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-much-does-vinyl-plank-flooring-cost-installed",
+      "destination": "https://thesanchesgroup.com/posts/how-much-does-vinyl-plank-flooring-cost-installed",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-choose-tree-service-leander",
+      "destination": "https://thesanchesgroup.com/posts/how-to-choose-tree-service-leander",
+      "permanent": true
+    },
+    {
+      "source": "/posts/how-to-find-texas-hub-certified-contractor-austin",
+      "destination": "https://thesanchesgroup.com/posts/how-to-find-texas-hub-certified-contractor-austin",
+      "permanent": true
+    },
+    {
+      "source": "/posts/hypoxylon-canker-oak-trees-texas",
+      "destination": "https://thesanchesgroup.com/posts/hypoxylon-canker-oak-trees-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/interior-painting-cost-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/interior-painting-cost-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/live-oak-trimming-central-texas",
+      "destination": "https://thesanchesgroup.com/posts/live-oak-trimming-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/lot-clearing-cost-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/lot-clearing-cost-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/match-drywall-texture-orange-peel-knockdown",
+      "destination": "https://thesanchesgroup.com/posts/match-drywall-texture-orange-peel-knockdown",
+      "permanent": true
+    },
+    {
+      "source": "/posts/meter-bank-replacement-austin-apartments",
+      "destination": "https://thesanchesgroup.com/posts/meter-bank-replacement-austin-apartments",
+      "permanent": true
+    },
+    {
+      "source": "/posts/nail-pops-new-construction-texas",
+      "destination": "https://thesanchesgroup.com/posts/nail-pops-new-construction-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/neighbor-tree-branches-overhanging-texas-law",
+      "destination": "https://thesanchesgroup.com/posts/neighbor-tree-branches-overhanging-texas-law",
+      "permanent": true
+    },
+    {
+      "source": "/posts/paint-sheen-guide-eggshell-satin-semigloss",
+      "destination": "https://thesanchesgroup.com/posts/paint-sheen-guide-eggshell-satin-semigloss",
+      "permanent": true
+    },
+    {
+      "source": "/posts/panel-upgrade-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/panel-upgrade-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/popcorn-ceiling-removal-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/popcorn-ceiling-removal-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/signs-tree-is-dying-central-texas",
+      "destination": "https://thesanchesgroup.com/posts/signs-tree-is-dying-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/stump-grinding-cost-leander-cedar-park",
+      "destination": "https://thesanchesgroup.com/posts/stump-grinding-cost-leander-cedar-park",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-fell-on-house-texas-insurance",
+      "destination": "https://thesanchesgroup.com/posts/tree-fell-on-house-texas-insurance",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-near-power-lines-texas",
+      "destination": "https://thesanchesgroup.com/posts/tree-near-power-lines-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-removal-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/posts/tree-removal-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-removal-cost-leander-tx",
+      "destination": "https://thesanchesgroup.com/posts/tree-removal-cost-leander-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-removal-georgetown-tx",
+      "destination": "https://thesanchesgroup.com/posts/tree-removal-georgetown-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-removal-liberty-hill-tx",
+      "destination": "https://thesanchesgroup.com/posts/tree-removal-liberty-hill-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-removal-permit-leander-cedar-park-austin",
+      "destination": "https://thesanchesgroup.com/posts/tree-removal-permit-leander-cedar-park-austin",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-roots-foundation-damage-texas",
+      "destination": "https://thesanchesgroup.com/posts/tree-roots-foundation-damage-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-service-round-rock-tx",
+      "destination": "https://thesanchesgroup.com/posts/tree-service-round-rock-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-trimming-cost-cedar-park-tx",
+      "destination": "https://thesanchesgroup.com/posts/tree-trimming-cost-cedar-park-tx",
+      "permanent": true
+    },
+    {
+      "source": "/posts/tree-work-before-selling-house-texas",
+      "destination": "https://thesanchesgroup.com/posts/tree-work-before-selling-house-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/water-damaged-drywall-patch-or-replace",
+      "destination": "https://thesanchesgroup.com/posts/water-damaged-drywall-patch-or-replace",
+      "permanent": true
+    },
+    {
+      "source": "/posts/what-a-contractor-needs-before-quoting-your-remodel",
+      "destination": "https://thesanchesgroup.com/posts/what-a-contractor-needs-before-quoting-your-remodel",
+      "permanent": true
+    },
+    {
+      "source": "/posts/what-to-do-before-flooring-installers-arrive",
+      "destination": "https://thesanchesgroup.com/posts/what-to-do-before-flooring-installers-arrive",
+      "permanent": true
+    },
+    {
+      "source": "/posts/when-to-trim-oak-trees-central-texas",
+      "destination": "https://thesanchesgroup.com/posts/when-to-trim-oak-trees-central-texas",
+      "permanent": true
+    },
+    {
+      "source": "/posts/wildfire-defensible-space-trees-hill-country",
+      "destination": "https://thesanchesgroup.com/posts/wildfire-defensible-space-trees-hill-country",
+      "permanent": true
+    },
+    {
       "source": "/neighborhoods",
       "destination": "/leander-neighborhoods",
       "permanent": true
@@ -13,46 +643,6 @@
     {
       "source": "/tree-service",
       "destination": "/tree-removal-leander-tx",
-      "permanent": true
-    },
-    {
-      "source": "/leander-home-buying-guide-2026",
-      "destination": "/leander-home-buyer-guide",
-      "permanent": true
-    },
-    {
-      "source": "/austin-real-estate-market-update-2026",
-      "destination": "/leander-real-estate-market-2026",
-      "permanent": true
-    },
-    {
-      "source": "/top-cedar-park-communities-2026",
-      "destination": "/posts/cedar-park-tx-neighborhood-guide-2026",
-      "permanent": true
-    },
-    {
-      "source": "/cedar-park-parks",
-      "destination": "/posts/a-local-s-guide-to-milburn-park-and-cedar-park-amenities",
-      "permanent": true
-    },
-    {
-      "source": "/new-construction-home-buying-guide",
-      "destination": "/new-construction-leander-tx",
-      "permanent": true
-    },
-    {
-      "source": "/family-neighborhoods-cedar-park-leander",
-      "destination": "/posts/best-neighborhoods-in-leander-tx-for-families-2026",
-      "permanent": true
-    },
-    {
-      "source": "/moving-checklist-austin",
-      "destination": "/posts/moving-to-austin-tx-2026-relocation-guide",
-      "permanent": true
-    },
-    {
-      "source": "/leander-housing-market",
-      "destination": "/leander-real-estate-market-2026",
       "permanent": true
     },
     {
