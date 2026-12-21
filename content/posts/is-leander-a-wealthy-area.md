@@ -133,6 +133,8 @@ So, **is Leander a wealthy area?** The answer is nuanced: Leander is an emerging
 
 If you’re considering buying or selling in Leander, Cedar Park, or anywhere in the Austin metro area, I’m here to help you navigate the market and find the perfect home or buyer for your needs.
 
+Put a number on your side of it first. If you own here, [what's my home worth](/whats-my-home-worth) gives you the starting point, and [selling your house in Leander](/sell-my-house-leander-tx) covers what actually moves the price. If you are buying into one of these neighborhoods, browse [homes for sale in Leander](/homes-for-sale-in-leander-tx) with the tax and HOA picture above in mind, not just the list price.
+
 ---
 
 ## Ready to Explore Leander Real Estate?
