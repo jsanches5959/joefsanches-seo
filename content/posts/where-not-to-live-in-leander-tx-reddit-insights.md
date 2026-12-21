@@ -49,6 +49,8 @@ A recurring theme in recent r/Leander threads is a warning against some of the "
 
 If you want a local expert who actually reads the "fine print" of these neighborhoods (and the Reddit threads!), I’m here to help.
 
+Here is how to use this list, not just read it. If you are still deciding between a new build and an established street, start with [new construction homes in Leander](/new-construction-leander-tx) and compare them against the resale neighborhoods named above. My [Leander home buyer guide](/leander-home-buyer-guide) walks through the order to do it in, so the tolls, taxes, and commute get checked before you fall for a kitchen. Selling a house to make the move? Get a straight number first at [what's my home worth](/whats-my-home-worth), then decide what part of Leander fits the budget for real.
+
 **Ready to find the right part of Leander?**
 Call or Text Joe Sanches: **(512) 663-8867**
 Email: **hello@joefsanches.com**

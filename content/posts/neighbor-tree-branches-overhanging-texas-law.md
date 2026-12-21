@@ -51,7 +51,7 @@ If the overhanging tree is an oak, trimming between February and June can expose
 ## How to handle it without a fight
 
 - **Talk first.** Most neighbors will agree to trimming, especially if you offer to cover your side.
-- **Split the cost.** Trimming the whole tree at once is often cheaper, and better for the tree, than trimming one side.
+- **Split the cost.** Trimming the whole tree at once is often cheaper, and better for the tree, than trimming one side. Before that conversation, look at [what tree work actually costs in Leander](/posts/tree-removal-cost-leander-tx) so both of you are arguing from real numbers, not a guess.
 - **Use one company.** One crew can trim both sides evenly in a single visit, so the tree doesn't end up lopsided.
 - **Check your HOA.** Some have rules on heavy pruning. See [HOA tree rules](/posts/hoa-tree-removal-rules-leander-tx).
 
